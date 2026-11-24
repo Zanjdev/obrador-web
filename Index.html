@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Obrador Artesanal La Espiga</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Obrador Artesanal La Espiga</h1>
+        <p>Pan, bollería y repostería elaborados de forma tradicional.</p>
+    </header>
+
+    <main>
+
+        <section>
+            <h2>Nuestros productos</h2>
+
+            <div class="productos">
+
+                <div class="tarjeta">
+                    <h3>Pan de Masa Madre</h3>
+                    <p>Fermentación lenta y sabor auténtico.</p>
+                    <p class="precio">4,50 €</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Croissant Artesano</h3>
+                    <p>Hojaldrado con mantequilla de calidad.</p>
+                    <p class="precio">1,80 €</p>
+                </div>
+
+                <div class="tarjeta">
+                    <h3>Tarta de Queso</h3>
+                    <p>Cremosa y horneada diariamente.</p>
+                    <p class="precio">18,00 €</p>
+                </div>
+
+            </div>
+        </section>
+
+        <section>
+            <h2>Contacto</h2>
+
+            <form id="contacto">
+                <label for="nombre">Nombre</label>
+                <input type="text" id="nombre" required>
+
+                <label for="email">Email</label>
+                <input type="email" id="email" required>
+
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" rows="5" required></textarea>
+
+                <button type="submit">Enviar</button>
+            </form>
+
+            <p id="respuesta"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2027 Obrador Artesanal La Espiga</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
