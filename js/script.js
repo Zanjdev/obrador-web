@@ -10,4 +10,5 @@ formulario.addEventListener("submit", function (event) {
         `Gracias por tu mensaje, ${nombre}. Te responderemos lo antes posible.`;
 
     formulario.reset();
+
 });
