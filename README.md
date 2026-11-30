@@ -59,16 +59,6 @@ cd obrador-artesanal
 
 No es necesario instalar dependencias ni utilizar servidores externos.
 
-## Objetivo de aprendizaje
-
-Este repositorio puede utilizarse para practicar:
-
-- Creación de repositorios Git.
-- Commits y gestión del historial.
-- Trabajo con ramas.
-- Merge y resolución de conflictos.
-- Pull Requests.
-- Publicación con GitHub.
 
 ## Posibles mejoras
 
