@@ -2,7 +2,7 @@
 
 Sitio web sencillo desarrollado con HTML, CSS y JavaScript para representar un obrador artesanal de panadería y repostería.
 
-Este proyecto tiene una finalidad educativa y está pensado para practicar conceptos básicos de desarrollo web y flujos de trabajo con Git y GitHub.
+Este proyecto tiene una finalidad educativa y está pensado para practicar conceptos básicos de desarrollo web y flujos de trabajo con Git, GitHub y Gitea.
 
 ## Características
 
