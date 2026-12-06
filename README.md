@@ -22,7 +22,7 @@ Este proyecto tiene una finalidad educativa y está pensado para practicar conce
 
 ```text
 obrador-artesanal/
-│
+├── .gitignore
 ├── index.html
 ├── README.md
 │
